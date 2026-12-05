@@ -1,50 +1,64 @@
+<div align="center">
+
 # Proxima
 
-## Project Description
+**Keep track of your team's projects: budget, duration, manager and developers.**
 
-Proxima is a real-time project update platform that enables teams to stay informed about project progress. The platform is built using React, MongoDB, Express, and Tailwind CSS.
+The React frontend of Proxima. Sign up, add projects with their tech, budget, duration, manager and team size, and edit or remove them as they change. Each account sees only its own projects.
 
-## Project Features
+![React](https://img.shields.io/badge/React-18-1a1b26?style=for-the-badge&logo=react&logoColor=7dcfff&labelColor=292e42) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-1a1b26?style=for-the-badge&logo=tailwindcss&logoColor=7dcfff&labelColor=292e42) ![React Router](https://img.shields.io/badge/React_Router-6-1a1b26?style=for-the-badge&logo=reactrouter&logoColor=f7768e&labelColor=292e42)
 
-- Real-time updates on project progress
-- Notifications for project milestones and deadlines
-- Collaborative team communication
-- Task and project management tools
-- Customizable project and task settings
+<sub>Part of **Proxima** &nbsp;·&nbsp; **frontend** (this repo) &nbsp;·&nbsp; [backend](https://github.com/sami999khan999/proxima-backend)</sub>
 
-## Tools & Libraries
+[**Live demo**](https://proxima-client.vercel.app) &nbsp;·&nbsp; [**Features**](#features) &nbsp;·&nbsp; [**Getting started**](#getting-started) &nbsp;·&nbsp; [**Development**](#development)
 
-The following tools and libraries have been used in the project:
+</div>
 
-- ReactJS
-- MongoDB
-- Express
-- Tailwind CSS
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
-## Installation
+<h3 align="center">Features</h3>
+<p align="center">A project list that's yours.</p>
 
-To run the project on your local machine, follow these steps:
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><b>Sign up and in</b><br><sub>Email and a strong password; a token keeps you signed in.</sub></td>
+    <td width="33%" align="center" valign="top"><b>Add projects</b><br><sub>Title, tech, budget, duration, manager and how many developers.</sub></td>
+    <td width="33%" align="center" valign="top"><b>Edit and remove</b><br><sub>Change a project in the same form, or delete it, and see when it was added.</sub></td>
+  </tr>
+</table>
 
-1. Clone the repository to your local machine:
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
-```
-git clone https://github.com/sami999khan999/proxima_client
-```
+<h3 align="center">Getting started</h3>
+<p align="center">Run the <a href="https://github.com/sami999khan999/proxima-backend">backend</a> first, then this.</p>
 
-2. Install the dependencies:
-
-```
+```sh
+git clone https://github.com/sami999khan999/proxima-frontend.git
+cd proxima-frontend
 npm install
+# point REACT_APP_BASE_URL in .env at the backend
+npm start            # http://localhost:3000
 ```
 
-3. Start the development server:
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
+
+<h3 align="center">Development</h3>
+<p align="center">The commands, and where things are.</p>
+
+```sh
+npm start          # dev server
+npm run build      # production build
+```
 
 ```
-npm start
+src/pages/         home, login, sign-up
+src/components/    navbar, project card, project form, footer
+src/context/       the signed-in user and the projects
+src/hooks/         login, sign-up, logout
 ```
 
-## Conclusion
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
-Proxima is a dynamic and user-friendly platform designed to keep teams informed about project progress in real-time. The platform has been built using modern web technologies and offers a range of features for effective project and task management.
-
-Note: The project requires a MongoDB database connection to function properly.
+<h3 align="center">Proxima</h3>
+<p align="center"><a href="#proxima">Back to top</a> &nbsp;·&nbsp; <a href="https://proxima-client.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/sami999khan999/proxima-backend">The backend</a></p>
+<p align="center"><sub>Made by <a href="https://github.com/sami999khan999">sami999khan999</a></sub></p>
